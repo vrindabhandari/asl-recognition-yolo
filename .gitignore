@@ -1,0 +1,22 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# YOLOv8 training output
+runs/
+
+# Pre-trained base models (re-downloadable from Ultralytics)
+yolov8*.pt
