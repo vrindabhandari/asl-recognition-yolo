@@ -69,4 +69,5 @@ Full evaluation, methodology, and per-class confusion analysis in [paper.pdf](./
 
 - **Vrinda Bhandari** — [@vrindabhandari](https://github.com/vrindabhandari) · vrindab@umd.edu
 - **John Riganati** — [@jpr3](https://github.com/jpr3) · jpr3@umd.edu
+
 CMSC426 (Computer Vision), University of Maryland · Spring 2026
